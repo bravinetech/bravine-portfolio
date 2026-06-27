@@ -4,20 +4,22 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #0a0a0a;
-  --muted: #6b7280;
-  --card: #f8fafc;
-  --border: #e5e7eb;
-  --accent: #6366f1;
+  --foreground: #0f172a;
+  --muted: #64748b;
+  --card: #f1f5f9;
+  --border: #e2e8f0;
+  --primary: #2563eb;
+  --accent: #0891b2;
 }
 
 .dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
-  --muted: #9ca3af;
-  --card: #131316;
-  --border: #27272a;
-  --accent: #818cf8;
+  --background: #0f172a;
+  --foreground: #ffffff;
+  --muted: #94a3b8;
+  --card: #1e293b;
+  --border: #334155;
+  --primary: #3b82f6;
+  --accent: #06b6d4;
 }
 
 @theme inline {
@@ -26,6 +28,7 @@
   --color-muted: var(--muted);
   --color-card: var(--card);
   --color-border: var(--border);
+  --color-primary: var(--primary);
   --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
@@ -38,6 +41,11 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
+}
+
+::selection {
+  background: var(--primary);
+  color: #ffffff;
 }
 
 @media (prefers-reduced-motion: reduce) {

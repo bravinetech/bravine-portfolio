@@ -13,11 +13,20 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const fullTitle = `${profile.name} — ${profile.roles.join(" | ")}`;
+
 export const metadata: Metadata = {
-  title: `${profile.name} — ${profile.role}`,
+  title: fullTitle,
   description: profile.tagline,
+  keywords: [
+    profile.name,
+    ...profile.roles,
+    "portfolio",
+    "software developer",
+    "Kenya",
+  ],
   openGraph: {
-    title: `${profile.name} — ${profile.role}`,
+    title: fullTitle,
     description: profile.tagline,
     type: "website",
   },
@@ -27,8 +36,7 @@ const themeScript = `
 (function () {
   try {
     var stored = localStorage.getItem('theme');
-    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    if (stored === 'dark' || (!stored && prefersDark)) {
+    if (stored !== 'light') {
       document.documentElement.classList.add('dark');
     }
   } catch (e) {}

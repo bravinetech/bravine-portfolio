@@ -1,6 +1,6 @@
 "use client";
 
-import { MoonIcon, SunIcon } from "./icons";
+import { FiMoon, FiSun } from "react-icons/fi";
 
 export default function ThemeToggle() {
   function toggle() {
@@ -20,8 +20,8 @@ export default function ThemeToggle() {
       aria-label="Toggle dark mode"
       className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-border text-foreground transition-colors hover:bg-card"
     >
-      <MoonIcon className="h-4 w-4 dark:hidden" />
-      <SunIcon className="hidden h-4 w-4 dark:block" />
+      <FiMoon className="h-4 w-4 dark:hidden" />
+      <FiSun className="hidden h-4 w-4 dark:block" />
     </button>
   );
 }

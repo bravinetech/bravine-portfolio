@@ -1,22 +1,24 @@
 export const profile = {
-  name: "Your Name",
-  role: "Software Developer",
+  name: "Bravine Ochieng",
+  roles: ["IT Assistant", "IT Technician", "Software Developer"],
   tagline:
-    "I build fast, accessible web applications and developer tools. Passionate about clean code, great UX, and shipping products that matter.",
+    "Building modern web applications, AI-powered solutions, and automation tools that solve real-world problems.",
   location: "Nairobi, Kenya",
-  email: "you@example.com",
+  email: "vinicious40@gmail.com",
+  phone: "+254 700 000 000",
   resumeUrl: "/resume.pdf",
   socials: {
-    github: "https://github.com/yourusername",
-    linkedin: "https://linkedin.com/in/yourusername",
-    twitter: "https://twitter.com/yourusername",
+    github: "https://github.com/bravinetech",
+    linkedin: "https://linkedin.com/in/bravine-ochieng",
+    email: "mailto:vinicious40@gmail.com",
   },
 };
 
 export const about = {
   paragraphs: [
-    "I'm a software developer with a love for turning ideas into polished, production-ready software. I enjoy working across the stack, from designing intuitive interfaces to architecting reliable backends.",
-    "When I'm not coding, you'll find me contributing to open source, writing technical articles, or exploring the latest in web technology.",
+    "Hello! I'm Bravine Ochieng, an Information Technology student and aspiring Software Engineer from Kenya.",
+    "I enjoy building websites, desktop applications, AI systems, and automation tools, and solving real-world problems through technology.",
+    "I have experience in IT support, networking, web development, and database management through my internship at KALRO and a range of personal software projects. I'm passionate about learning emerging technologies and contributing to innovative teams.",
   ],
 };
 
@@ -24,33 +26,53 @@ export type Project = {
   title: string;
   description: string;
   tags: string[];
+  category: string;
   github?: string;
   demo?: string;
 };
 
+export const projectCategories = ["All", "Web", "AI", "Automation", "Desktop"];
+
 export const projects: Project[] = [
   {
-    title: "TaskFlow",
+    title: "AI Personalized Learning System",
     description:
-      "A real-time collaborative task manager with drag-and-drop boards, live presence, and offline support. Built for teams that move fast.",
-    tags: ["Next.js", "TypeScript", "WebSockets", "PostgreSQL"],
-    github: "https://github.com/yourusername/taskflow",
-    demo: "https://taskflow.example.com",
+      "A machine-learning platform that recommends tailored learning paths and resources to students based on their performance and goals.",
+    tags: ["Python", "Flask", "MySQL", "Machine Learning"],
+    category: "AI",
+    github: "https://github.com/bravinetech",
   },
   {
-    title: "DevMetrics",
+    title: "Bus Booking System",
     description:
-      "An analytics dashboard that surfaces engineering insights from Git history — review times, deploy frequency, and bottlenecks.",
-    tags: ["React", "Node.js", "D3", "Docker"],
-    github: "https://github.com/yourusername/devmetrics",
-    demo: "https://devmetrics.example.com",
+      "A responsive bus booking interface for searching routes, selecting seats, and reserving tickets online.",
+    tags: ["React", "CSS", "JavaScript"],
+    category: "Web",
+    github: "https://github.com/bravinetech",
   },
   {
-    title: "Snippet CLI",
+    title: "Kerugoya Municipality Boarding School Website",
     description:
-      "A blazing-fast command-line tool for saving, searching, and sharing code snippets across machines with end-to-end encryption.",
-    tags: ["Rust", "CLI", "SQLite"],
-    github: "https://github.com/yourusername/snippet-cli",
+      "A school website with an admission system and online application workflow for prospective students.",
+    tags: ["React", "Tailwind CSS"],
+    category: "Web",
+    github: "https://github.com/bravinetech",
+  },
+  {
+    title: "WhatsApp Bot",
+    description:
+      "An automation bot that responds to commands and handles messaging workflows on WhatsApp.",
+    tags: ["Node.js", "Automation"],
+    category: "Automation",
+    github: "https://github.com/bravinetech",
+  },
+  {
+    title: "Fingerprint Login System",
+    description:
+      "A biometric authentication system that secures application access using fingerprint verification.",
+    tags: ["Python", "Biometrics"],
+    category: "Desktop",
+    github: "https://github.com/bravinetech",
   },
 ];
 
@@ -62,57 +84,69 @@ export type SkillGroup = {
 export const skills: SkillGroup[] = [
   {
     category: "Languages",
-    items: ["TypeScript", "JavaScript", "Python", "Go", "Rust", "SQL"],
+    items: ["HTML", "CSS", "JavaScript", "Python", "C#", "SQL"],
   },
   {
-    category: "Frontend",
-    items: ["React", "Next.js", "Tailwind CSS", "Vue", "HTML", "CSS"],
+    category: "Frameworks",
+    items: ["React", "Flask", "Bootstrap", "Tailwind CSS"],
   },
   {
-    category: "Backend",
-    items: ["Node.js", "PostgreSQL", "Redis", "GraphQL", "REST", "Prisma"],
+    category: "Databases",
+    items: ["MySQL"],
   },
   {
-    category: "Tools & DevOps",
-    items: ["Git", "Docker", "AWS", "CI/CD", "Linux", "Vercel"],
+    category: "Tools",
+    items: ["VS Code", "Git", "GitHub", "Figma", "Windows Server"],
   },
 ];
 
-export type Experience = {
-  role: string;
-  company: string;
+export type TimelineItem = {
+  title: string;
+  org: string;
   period: string;
   description: string;
+  points?: string[];
 };
 
-export const experience: Experience[] = [
+export const timeline: TimelineItem[] = [
   {
-    role: "Senior Software Engineer",
-    company: "Acme Corp",
-    period: "2023 — Present",
-    description:
-      "Lead development of the core platform serving 1M+ users. Drove a migration to a modern Next.js stack, cutting page load times by 40%.",
+    title: "IT Technician",
+    org: "KALRO",
+    period: "April 2024 — August 2024",
+    description: "IT support and infrastructure internship.",
+    points: [
+      "Computer maintenance and hardware diagnostics",
+      "Printer installation and Windows installation",
+      "Network troubleshooting",
+      "User support",
+    ],
   },
   {
-    role: "Software Engineer",
-    company: "Startup Inc",
-    period: "2021 — 2023",
+    title: "BSc, Information Technology",
+    org: "Kirinyaga University",
+    period: "Student",
     description:
-      "Built and shipped features across the stack. Designed the public API and improved test coverage from 35% to 90%.",
+      "Pursuing a Bachelor of Information Technology, focusing on software development, networking, and databases.",
   },
-  {
-    role: "Junior Developer",
-    company: "Web Studio",
-    period: "2019 — 2021",
-    description:
-      "Delivered client websites and internal tools. Established the component library still in use today.",
-  },
+];
+
+export type Certification = {
+  title: string;
+  issuer?: string;
+};
+
+export const certifications: Certification[] = [
+  { title: "ISC2 Cybersecurity Candidate" },
+  { title: "Information Technology" },
+  { title: "Networking" },
+  { title: "Web Development" },
 ];
 
 export const navLinks = [
   { href: "#about", label: "About" },
-  { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
+  { href: "#projects", label: "Projects" },
+  { href: "#certifications", label: "Certifications" },
   { href: "#contact", label: "Contact" },
 ];
