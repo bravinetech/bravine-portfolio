@@ -4,3 +4,8 @@
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+[build.environment]
+  NEXT_PUBLIC_EMAILJS_SERVICE_ID = "service_sj9befo"
+  NEXT_PUBLIC_EMAILJS_TEMPLATE_ID = "template_cy8267j"
+  NEXT_PUBLIC_EMAILJS_PUBLIC_KEY = "bO1YyxSrpCdexGV1Y"
