@@ -3,27 +3,33 @@ import React from 'react';
 const Projects = () => {
   const projects = [
     {
-      title: "E-Commerce Platform",
-      description: "Complete full-stack e-commerce solution with payment integration",
-      tech: ["React", "Node.js", "MongoDB", "Stripe"],
+      title: "AI Personalized Learning System",
+      description: "Designed and developed an AI-powered learning platform that personalizes educational content and quizzes based on each student's learning progress, improving engagement and performance.",
+      tech: ["Python", "Flask", "MySQL", "HTML", "CSS", "JavaScript"],
       link: "#"
     },
     {
-      title: "Portfolio Website",
-      description: "Modern portfolio website with smooth animations and responsive design",
-      tech: ["React", "CSS3", "Framer Motion"],
+      title: "School Management Website",
+      description: "Built a responsive school website for Kerugoya Municipality Boarding School featuring admissions, academics, revision papers, past papers, and contact information.",
+      tech: ["React", "Tailwind CSS", "JavaScript"],
       link: "#"
     },
     {
-      title: "Task Management App",
-      description: "Productivity app for team collaboration with real-time updates",
-      tech: ["Vue.js", "Express", "PostgreSQL"],
+      title: "Bus Booking System",
+      description: "Developed a web-based bus booking platform that enables users to search routes, book seats, and manage reservations through an intuitive interface.",
+      tech: ["HTML", "CSS", "JavaScript"],
       link: "#"
     },
     {
-      title: "Weather Dashboard",
-      description: "Real-time weather tracking application with interactive maps",
-      tech: ["JavaScript", "API", "Tailwind CSS"],
+      title: "Fingerprint Authentication System",
+      description: "Created a secure biometric login application using C# and .NET that authenticates users through fingerprint recognition for enhanced system security.",
+      tech: ["C#", ".NET Framework"],
+      link: "#"
+    },
+    {
+      title: "WhatsApp Automation Bot",
+      description: "Developed a WhatsApp bot capable of automating responses and executing custom commands, streamlining communication and repetitive tasks.",
+      tech: ["Node.js", "JavaScript", "WhatsApp API"],
       link: "#"
     }
   ];
@@ -43,7 +49,7 @@ const Projects = () => {
                   <span className="tech-tag" key={techIndex}>{tech}</span>
                 ))}
               </div>
-              <a href={project.link} className="project-link">View Project →</a>
+              <a href={project.link} className="project-link">View Details →</a>
             </div>
           ))}
         </div>
