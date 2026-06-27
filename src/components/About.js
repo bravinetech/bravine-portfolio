@@ -49,10 +49,10 @@ const About = () => {
       const progress = currentStep / steps;
       
       setCounters({
-        experience: Math.min(Math.floor(4 * progress), 4),
-        projects: Math.min(Math.floor(50 * progress), 50),
-        clients: Math.min(Math.floor(30 * progress), 30),
-        technologies: Math.min(Math.floor(20 * progress), 20)
+        experience: Math.min(Math.floor(3 * progress), 3),
+        projects: Math.min(Math.floor(15 * progress), 15),
+        clients: Math.min(Math.floor(10 * progress), 10),
+        technologies: Math.min(Math.floor(25 * progress), 25)
       });
       
       if (currentStep >= steps) {
@@ -73,18 +73,13 @@ const About = () => {
           <div className="about-main">
             <div className="about-text">
               <p className="highlight-text">
-                I'm a passionate full stack developer with a keen eye for design and a love 
-                for creating seamless user experiences.
+                I'm a passionate Information Technology professional and Bachelor of Science in Information Technology student at Kirinyaga University.
               </p>
               <p>
-                My journey in web development started with curiosity and has evolved into a career 
-                dedicated to building innovative digital solutions.
+                I am dedicated to building innovative software solutions, providing reliable IT support, and exploring artificial intelligence and cybersecurity. My path in IT is driven by a strong desire to solve real-world problems and optimize digital environments.
               </p>
               <p>
-                I specialize in modern web technologies and enjoy working on projects that 
-                challenge me to learn and grow. Whether it's developing responsive front- 
-                end interfaces or building robust back-end systems, I approach every project 
-                with enthusiasm and attention to detail.
+                I specialize in transforming ideas into innovative, secure, and user-focused digital experiences. Whether creating full-stack web applications, configuring network infrastructure, or implementing secure biometric systems, I combine technical precision with cybersecurity awareness to build systems that are both powerful and safe.
               </p>
             </div>
             

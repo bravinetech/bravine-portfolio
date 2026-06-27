@@ -1,9 +1,32 @@
 import React from 'react';
 
 const Skills = () => {
-  const frontendSkills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'Vue.js', 'Tailwind CSS'];
-  const backendSkills = ['Node.js', 'Python', 'MongoDB', 'PostgreSQL', 'Docker', 'REST APIs'];
-  const toolsSkills = ['Git', 'Figma', 'AWS', 'Responsive Design', 'UI/UX Design', 'Performance'];
+  const frontendSkills = ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS'];
+  const backendSkills = ['Python (Flask)', 'C#', '.NET', 'Java', 'Node.js (basic)', 'MySQL', 'SQL'];
+  const networkingSkills = [
+    'Windows Server',
+    'Linux',
+    'Cisco Packet Tracer',
+    'Computer Hardware & Maintenance',
+    'Network Troubleshooting',
+    'Printer Configuration'
+  ];
+  const securityToolsSkills = [
+    'Network Security Fundamentals',
+    'Secure Authentication',
+    'System Hardening (basic)',
+    'Cybersecurity Fundamentals',
+    'Git / GitHub',
+    'VS Code / Visual Studio',
+    'Vite',
+    'EmailJS'
+  ];
+  const learningSkills = [
+    'Artificial Intelligence (AI)',
+    'Cloud Computing',
+    'Advanced Cybersecurity',
+    'Machine Learning'
+  ];
 
   return (
     <section id="skills" className="skills">
@@ -16,7 +39,7 @@ const Skills = () => {
             <div className="skill-items">
               {frontendSkills.map((skill, index) => (
                 <div className="skill-item" key={index}>
-                  <span>⚡</span>
+                  <span>🎨</span>
                   <span>{skill}</span>
                 </div>
               ))}
@@ -24,11 +47,23 @@ const Skills = () => {
           </div>
           
           <div className="skill-category fade-in">
-            <h3 className="skill-category-title">Backend Development</h3>
+            <h3 className="skill-category-title">Backend & Database</h3>
             <div className="skill-items">
               {backendSkills.map((skill, index) => (
                 <div className="skill-item" key={index}>
-                  <span>⚡</span>
+                  <span>⚙️</span>
+                  <span>{skill}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="skill-category fade-in">
+            <h3 className="skill-category-title">Networking & IT Support</h3>
+            <div className="skill-items">
+              {networkingSkills.map((skill, index) => (
+                <div className="skill-item" key={index}>
+                  <span>🌐</span>
                   <span>{skill}</span>
                 </div>
               ))}
@@ -36,11 +71,23 @@ const Skills = () => {
           </div>
           
           <div className="skill-category fade-in">
-            <h3 className="skill-category-title">Tools & Others</h3>
+            <h3 className="skill-category-title">Cybersecurity & Tools</h3>
             <div className="skill-items">
-              {toolsSkills.map((skill, index) => (
+              {securityToolsSkills.map((skill, index) => (
                 <div className="skill-item" key={index}>
-                  <span>⚡</span>
+                  <span>🛡️</span>
+                  <span>{skill}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="skill-category fade-in">
+            <h3 className="skill-category-title">Currently Learning</h3>
+            <div className="skill-items">
+              {learningSkills.map((skill, index) => (
+                <div className="skill-item" key={index}>
+                  <span>🧠</span>
                   <span>{skill}</span>
                 </div>
               ))}
@@ -52,4 +99,4 @@ const Skills = () => {
   );
 };
 
-export default Skills;  // <-- MUST be this exact line
+export default Skills;

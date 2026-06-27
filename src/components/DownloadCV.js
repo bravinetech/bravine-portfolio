@@ -8,7 +8,7 @@ const DownloadCV = () => {
       <html>
       <head>
         <meta charset="UTF-8">
-        <title>Bravin Ochieng - CV</title>
+        <title>Bravine Ochieng - CV</title>
         <style>
           * {
             margin: 0;
@@ -34,7 +34,7 @@ const DownloadCV = () => {
           }
           
           .cv-header {
-            background: linear-gradient(135deg, #667eea, #764ba2);
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
             color: white;
             padding: 40px;
             text-align: center;
@@ -48,6 +48,7 @@ const DownloadCV = () => {
           .cv-header p {
             font-size: 1.1rem;
             opacity: 0.9;
+            font-weight: 500;
           }
           
           .contact-info {
@@ -75,38 +76,39 @@ const DownloadCV = () => {
           
           .section-title {
             font-size: 1.5rem;
-            color: #667eea;
-            border-bottom: 3px solid #667eea;
+            color: #1e3c72;
+            border-bottom: 3px solid #1e3c72;
             padding-bottom: 8px;
             margin-bottom: 20px;
+            font-weight: 700;
           }
           
-          .education-item, .experience-item {
+          .education-item, .experience-item, .project-item {
             margin-bottom: 25px;
           }
           
           .item-title {
             font-size: 1.2rem;
             font-weight: bold;
-            color: #764ba2;
+            color: #2a5298;
             margin-bottom: 5px;
           }
           
           .item-subtitle {
             font-weight: 600;
-            color: #667eea;
+            color: #1e3c72;
             margin-bottom: 5px;
           }
           
           .item-date {
-            color: #999;
+            color: #777;
             font-size: 0.85rem;
             margin-bottom: 10px;
           }
           
           .item-description {
             color: #555;
-            margin-top: 10px;
+            margin-top: 5px;
           }
           
           .item-description ul {
@@ -118,20 +120,30 @@ const DownloadCV = () => {
             margin-bottom: 5px;
           }
           
-          .strengths-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 10px;
+          .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
           }
           
-          .strength-tag {
-            background: linear-gradient(135deg, #667eea20, #764ba220);
-            color: #667eea;
-            padding: 5px 15px;
-            border-radius: 20px;
+          .skill-cat {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #1e3c72;
+          }
+          
+          .skill-cat h4 {
+            color: #1e3c72;
+            margin-bottom: 8px;
+            font-size: 1rem;
+          }
+          
+          .skill-cat p {
             font-size: 0.85rem;
-            font-weight: 500;
+            color: #555;
+            line-height: 1.4;
           }
           
           .footer {
@@ -157,11 +169,12 @@ const DownloadCV = () => {
       <body>
         <div class="cv-container">
           <div class="cv-header">
-            <h1>Bravin Ochieng</h1>
+            <h1>Bravine Ochieng</h1>
+            <p>IT Assistant | IT Technician | Software Developer | Cybersecurity Enthusiast</p>
             <div class="contact-info">
               <span>📧 vinicious40@gmail.com</span>
               <span>📱 +254796170980</span>
-              <span>📍 Kenya</span>
+              <span>📍 Nairobi, Kenya</span>
             </div>
           </div>
           
@@ -169,100 +182,104 @@ const DownloadCV = () => {
             <!-- Professional Summary -->
             <div class="section">
               <h2 class="section-title">Professional Summary</h2>
-              <p>Analytical and detail-oriented Systems Design specialist, AI trainer, tutor, and professional writer with strong technical, research, and communication skills. Experienced in conversational AI evaluation, structured dialogue creation, and technical documentation. Skilled at identifying system weaknesses, adapting to changing requirements, and delivering clear, high-quality written and analytical work. Open to project-based AI testing, dialogue design, and evaluation roles.</p>
+              <p>Passionate Information Technology professional and Bachelor of Science in Information Technology student at Kirinyaga University, dedicated to building innovative software solutions, providing reliable IT support, and exploring artificial intelligence and cybersecurity. Skillfully transforming ideas into innovative, secure, and user-focused digital experiences.</p>
             </div>
             
             <!-- Education -->
             <div class="section">
               <h2 class="section-title">Education</h2>
-              
               <div class="education-item">
-                <div class="item-title">Master of Science in Systems Design</div>
-                <div class="item-subtitle">United States International University (USIU), Kenya</div>
-                <div class="item-date">2021 - 2024</div>
-              </div>
-              
-              <div class="education-item">
-                <div class="item-title">Bachelor's Degree in Information Technology</div>
-                <div class="item-subtitle">United States International University (USIU), Kenya</div>
-                <div class="item-date">2016 - 2020</div>
+                <div class="item-title">Bachelor of Science in Information Technology</div>
+                <div class="item-subtitle">Kirinyaga University, Kenya</div>
+                <div class="item-date">Ongoing</div>
               </div>
             </div>
             
-            <!-- Professional Experience -->
+            <!-- Core Projects -->
             <div class="section">
-              <h2 class="section-title">Professional Experience</h2>
+              <h2 class="section-title">Core Projects</h2>
               
-              <div class="experience-item">
-                <div class="item-title">Freelance Writer</div>
-                <div class="item-subtitle">Remote (Global Clients)</div>
+              <div class="project-item">
+                <div class="item-title">1. AI Personalized Learning System</div>
+                <div class="item-subtitle">Python, Flask, MySQL, HTML, CSS, JavaScript</div>
                 <div class="item-description">
-                  <ul>
-                    <li>Produced academic, technical, and creative content for international clients</li>
-                    <li>Adjusted tone and structure based on audience and project goals</li>
-                    <li>Consistently met deadlines while maintaining quality and originality</li>
-                  </ul>
+                  Designed and developed an AI-powered learning platform that personalizes educational content and quizzes based on each student's learning progress, improving engagement and performance.
                 </div>
               </div>
               
-              <div class="experience-item">
-                <div class="item-title">University Tutor</div>
-                <div class="item-subtitle">Part-Time</div>
+              <div class="project-item">
+                <div class="item-title">2. School Management Website</div>
+                <div class="item-subtitle">React, Tailwind CSS, JavaScript</div>
                 <div class="item-description">
-                  <ul>
-                    <li>Tutored undergraduate students in IT, systems analysis, and research methods</li>
-                    <li>Assisted with academic writing, documentation, and project supervision</li>
-                    <li>Simplified complex technical concepts into clear, understandable lessons</li>
-                  </ul>
+                  Built a responsive school website for Kerugoya Municipality Boarding School featuring admissions, academics, revision papers, past papers, and contact information.
                 </div>
               </div>
               
-              <div class="experience-item">
-                <div class="item-title">AI Trainer / Data Annotator</div>
-                <div class="item-subtitle">Remote</div>
+              <div class="project-item">
+                <div class="item-title">3. Bus Booking System</div>
+                <div class="item-subtitle">HTML, CSS, JavaScript</div>
                 <div class="item-description">
-                  <ul>
-                    <li>Evaluated and improved AI model responses using structured guidelines and rubrics</li>
-                    <li>Detected inconsistencies, logical gaps, and conversational weaknesses</li>
-                    <li>Documented findings clearly and contributed to model quality improvement</li>
-                  </ul>
+                  Developed a web-based bus booking platform that enables users to search routes, book seats, and manage reservations through an intuitive interface.
+                </div>
+              </div>
+              
+              <div class="project-item">
+                <div class="item-title">4. Fingerprint Authentication System</div>
+                <div class="item-subtitle">C#, .NET Framework</div>
+                <div class="item-description">
+                  Created a secure biometric login application using C# and .NET that authenticates users through fingerprint recognition for enhanced system security.
+                </div>
+              </div>
+              
+              <div class="project-item">
+                <div class="item-title">5. WhatsApp Automation Bot</div>
+                <div class="item-subtitle">Node.js, JavaScript, WhatsApp API</div>
+                <div class="item-description">
+                  Developed a WhatsApp bot capable of automating responses and executing custom commands, streamlining communication and repetitive tasks.
                 </div>
               </div>
             </div>
-            
-            <!-- Additional Strengths -->
+
+            <!-- Technical Skills -->
             <div class="section">
-              <h2 class="section-title">Additional Strengths</h2>
-              <div class="strengths-list">
-                <span class="strength-tag">Strong analytical and storytelling ability</span>
-                <span class="strength-tag">High attention to detail and consistency</span>
-                <span class="strength-tag">Ability to work with structured rubrics and guidelines</span>
-                <span class="strength-tag">Clear written and verbal communication</span>
-                <span class="strength-tag">Adaptability to evolving project requirements</span>
-              </div>
-            </div>
-            
-            <!-- English Proficiency -->
-            <div class="section">
-              <h2 class="section-title">English Proficiency</h2>
-              <p><strong>Level:</strong> C2 - Fluent / Professional Proficiency</p>
-              <div class="item-description">
-                <ul>
-                  <li>Advanced reading, writing, listening, and speaking ability</li>
-                  <li>Comfortable producing professional reports, creative content, and complex multi-turn conversations in English</li>
-                </ul>
+              <h2 class="section-title">Technical Skills</h2>
+              <div class="skills-grid">
+                <div class="skill-cat">
+                  <h4>Frontend</h4>
+                  <p>React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS</p>
+                </div>
+                <div class="skill-cat">
+                  <h4>Backend & Database</h4>
+                  <p>Python (Flask), C#, Java, Node.js, MySQL, SQL</p>
+                </div>
+                <div class="skill-cat">
+                  <h4>Networking & IT</h4>
+                  <p>Windows Server, Linux, Cisco Packet Tracer, Computer Hardware & Maintenance, Network Troubleshooting, Printer Configuration</p>
+                </div>
+                <div class="skill-cat">
+                  <h4>Cybersecurity</h4>
+                  <p>Network Security Fundamentals, Secure Authentication, System Hardening (basic), Cybersecurity Fundamentals</p>
+                </div>
+                <div class="skill-cat">
+                  <h4>Tools & Platforms</h4>
+                  <p>Git, GitHub, VS Code, Visual Studio, Vite, EmailJS</p>
+                </div>
+                <div class="skill-cat">
+                  <h4>Currently Learning</h4>
+                  <p>Artificial Intelligence (AI), Cloud Computing, Advanced Cybersecurity, Machine Learning</p>
+                </div>
               </div>
             </div>
             
             <!-- Availability -->
             <div class="section">
               <h2 class="section-title">Availability</h2>
-              <p>Open to part-time, remote, and project-based opportunities.</p>
+              <p>Open to internship, part-time, full-time, remote, and project-based opportunities in IT and Software Engineering.</p>
             </div>
           </div>
           
           <div class="footer">
-            <p>© ${new Date().getFullYear()} Bravin Ochieng | Professional CV</p>
+            <p>© ${new Date().getFullYear()} Bravine Ochieng | Professional CV</p>
           </div>
         </div>
       </body>
@@ -273,7 +290,7 @@ const DownloadCV = () => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'Bravin_Ochieng_CV.html';
+    a.download = 'Bravine_Ochieng_CV.html';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);

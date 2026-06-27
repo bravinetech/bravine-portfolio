@@ -93,7 +93,7 @@ const Hero = () => {
             </div>
             <div>
               <h3 style={{ marginBottom: '0.5rem' }}>Bravine Ochieng</h3>
-              <p>Full Stack Developer</p>
+              <p>IT Assistant & Software Developer</p>
             </div>
           </div>
         </div>
